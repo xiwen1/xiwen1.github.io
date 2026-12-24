@@ -16,6 +16,20 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-blog",
+          title: "blog",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Research previews, blogs, and open-source systems.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
         },{id: "nav-repositories",
           title: "repositories",
           description: "",
@@ -30,7 +44,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "books-the-godfather",
+        },{id: "post-pyrua-duplex-real-time-voice-control-for-robots-in-motion",
+        
+          title: 'PyRUA-Duplex: Real-Time Voice Control for Robots in Motion <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "A Skydive-style full-duplex and streaming harness for PyRUA-Coder 1.0 that executes Python statements mid-decode, tracks moving targets, and preempts actions in real time on live voice redirects or workspace hazards.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://dagroup-pku.github.io/pyrua-duplex/", "_blank");
+          
+        },
+      },{id: "post-researchboost-agent-ai-that-accelerates-the-research-that-advances-ai",
+        
+          title: 'ResearchBoost-Agent: AI That Accelerates the Research That Advances AI <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "An open-source autonomous agent that profiles, optimizes, and validates AI training code under frozen judges, accompanied by RSI-Infra Bench, NPU vs. GPU optimization studies, and transfer-law analyses.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://ai4ai-for-anything.github.io/blog/", "_blank");
+          
+        },
+      },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
           section: "Books",handler: () => {
@@ -59,51 +95,16 @@ ninja.data = [{
           section: "News",},{id: "news-mhla-is-accepted-by-iclr-2026",
           title: 'MHLA is accepted by ICLR 2026.',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
+          section: "News",},{id: "projects-pyrua-duplex",
+          title: 'PyRUA-Duplex',
+          description: "Real-time full-duplex and streaming voice control for robots in motion (Co-first author, DAGroup, PKU).",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
+              window.location.href = "/projects/pyrua_duplex/";
+            },},{id: "projects-researchboost-agent-rba",
+          title: 'ResearchBoost-Agent (RBA)',
+          description: "Open-source autonomous agent that profiles, optimizes, and validates AI training code under frozen judges.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project/";
+              window.location.href = "/projects/researchboost_agent/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
