@@ -4,4 +4,8 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - DAGroup-PKU/PyRUA-Lean
+  - DAGroup-PKU/ResearchBoost-Agent
+  - DAGroup-PKU/SwiftWAM
+  - DAGroup-PKU/ESPA
   - DAGroup-PKU/MHLA
